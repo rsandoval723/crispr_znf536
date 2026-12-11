@@ -10,6 +10,22 @@ End-to-end bulk RNA-seq pipeline quantifying gene-level transcriptional changes 
 
 ---
 
+## Key Results & Figures
+
+### Sample Clustering (PCA)
+![PCA Plot](results/deseq2/pca_plot.png)
+
+### Differential Gene Expression (`ZNF536_KI` vs. `WT`)
+![Volcano Plot](results/deseq2/volcano_plot.png)
+
+### Top 25 Differentially Expressed Genes
+![Top 25 DEGs Heatmap](results/deseq2/top25_heatmap.png)
+
+### Gene Set Enrichment Analysis (GO Biological Process)
+![GSEA GO Biological Process Dotplot](results/enrichment/gsea_bp_dotplot.png)
+
+---
+
 ## Dataset & Experimental Design
 * **Organism / Cell Line:** *Homo sapiens* — SH-SY5Y neuroblastoma (`Illumina NovaSeq 6000`, `2 × 150 bp` paired-end)
 * **BioProject / GEO:** `PRJNA1301126` / `GSE304368`
