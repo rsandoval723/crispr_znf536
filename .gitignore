@@ -1,0 +1,16 @@
+# Large sequencing reads and intermediate trimmed files
+data/raw_data/
+data/trimmed/
+
+# Reference transcriptome indexes and large mapping tables
+reference/
+
+# Heavy quantification binary/aux files (keep summary logs or re-generate)
+results/quants/*/aux_info/
+results/quants/*/libParams/
+
+# macOS and R temporary files
+.DS_Store
+.Rhistory
+.RData
+.Rproj.user/

@@ -1,0 +1,26 @@
+{
+  "read_files": [
+    "data/trimmed/SRR34855644_1_val_1.fq.gz",
+    "data/trimmed/SRR34855644_2_val_2.fq.gz"
+  ],
+  "expected_format": "ISR",
+  "compatible_fragment_ratio": 0.8110620509878567,
+  "num_compatible_fragments": 1351583,
+  "num_incompatible_fragments": 314853,
+  "num_assigned_fragments": 1351583,
+  "num_frags_with_concordant_consistent_mappings": 1333854,
+  "num_frags_with_inconsistent_or_orphan_mappings": 409872,
+  "strand_mapping_bias": 0.22413585507086206,
+  "IU": 0,
+  "ISF": 385331,
+  "ISR": 1333854,
+  "OU": 0,
+  "OSF": 0,
+  "OSR": 0,
+  "MU": 0,
+  "MSF": 0,
+  "MSR": 0,
+  "U": 0,
+  "SF": 12292,
+  "SR": 12249
+}

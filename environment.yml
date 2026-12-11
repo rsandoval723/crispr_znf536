@@ -1,0 +1,20 @@
+name: rnaseq
+channels:
+  - conda-forge
+dependencies:
+  - fastqc
+  - multiqc
+  - trim-galore
+  - salmon
+  - sra-tools
+  - r-base
+  - r-tidyverse
+  - r-pheatmap
+  - r-ggrepel
+  - bioconductor-deseq2
+  - bioconductor-tximport
+  - bioconductor-rtracklayer
+  - gh
+  - bioconductor-clusterprofiler
+  - bioconductor-org.hs.eg.db
+prefix: /Users/rafaelsandoval/miniforge3/envs/rnaseq
